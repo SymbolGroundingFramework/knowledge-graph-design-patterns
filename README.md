@@ -3,6 +3,8 @@
 > Knowledge graphs rarely fail because they lack nodes, edges, labels, or queries.
 > They fail when they lose the distinctions needed to defend a consequential answer.
 
+Part of the [Symbol Grounding Framework](https://github.com/SymbolGroundingFramework). These are the **projection blueprints**: how a claim held in the UMS lands in Neo4j, RDF, TypeDB or SQL without silently losing what it said.
+
 Thirty patterns for building knowledge graphs that can defend their answers. Each pattern is a **card**: a named, reusable distinction that a graph must preserve — canonical identity, source basis, evidence, conflict, authority, time, correction, projection fidelity — together with the query that uses it, the guard that proves it can fire, and the platform encodings for carrying it.
 
 Each card carries twenty sections: classification, one-line purpose, trigger, problem, why the simple model fails, minimum semantic form, canonical example, what it preserves, what it does not establish, why it matters, cost, when not to use, platform encodings (UMS/SQL, Neo4j, RDF, TypeDB), good-case query, guard, prove it can fire, cross-domain transfer, and related patterns. [`CARD_FIELDS_SPEC.md`](CARD_FIELDS_SPEC.md) specifies four further fields the cards do not yet carry, and says why they are written down before being filled in thirty times.
